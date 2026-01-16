@@ -1,0 +1,10 @@
+
+{
+  "name": "Vibee - Next-Gen Social Platform",
+  "description": "A high-end social media platform featuring real-time feeds, a secret 'Crush' matching system, monetized engagement wallets, and a video 'Committee Room' conferencing suite.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
